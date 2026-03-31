@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yellin Furniture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a href="#" class="brand">OYU.</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#">Catalog</a>
+        <a href="#">About us</a>
+        <a href="#">Collections</a>
+        <a href="#">Payment & Delivery</a>
+      </nav>
+
+      <div class="icons">
+        <button type="button" aria-label="검색">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6" />
+            <path d="M16 16l4 4" />
+          </svg>
+        </button>
+        <button type="button" aria-label="찜">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 20.5l-1.45-1.32C6.4 15.36 3 12.28 3 8.5 3 6 5 4 7.5 4c1.74 0 3.41 1 4.5 2.54C13.09 5 14.76 4 16.5 4 19 4 21 6 21 8.5c0 3.78-3.4 6.86-8.55 10.68L12 20.5z"
+            />
+          </svg>
+        </button>
+        <button type="button" aria-label="프로필">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="8" r="3.5" />
+            <path d="M6 19.5v-.5a6 6 0 0112 0v.5" />
+          </svg>
+        </button>
+        <button type="button" aria-label="장바구니">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 7h15l-1.5 9H7.5L6 7z" />
+            <path d="M6 7V5a1 1 0 011-1h2" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <h1 class="hero-title">OYU.</h1>
+        <div class="hero-banner">
+          <img src="./hero-original.png" alt="Yellin stool hero image" />
+        </div>
+      </section>
+
+      <section class="bestsellers section">
+        <div class="section-title-wrap">
+          <div class="line"></div>
+          <h2>Bestsellers</h2>
+        </div>
+
+        <div class="section-top">
+          <p> 비어있는 공간에 오유의 선 하나만을 더하는 것만으로도 그곳은 가장 고요한 안식처가 됩니다. </p>
+          <p>고객들이 가장 사랑하는 오유의 마스터피스를 만나보세요.</p>
+          <a class="btn dark" href="#">More detailed</a>
+        </div>
+
+        <div class="product-row">
+          <article class="product-card">
+            <img
+              src="./product-1.png"
+              alt="Chairs and armchairs"
+            />
+            <h3>듄 커브</h3>
+          </article>
+          <article class="product-card active">
+            <img
+              src="./product-2.png"
+              alt="Center chair"
+            />
+            <h3>붐 클라우드</h3>
+          </article>
+          <article class="product-card">
+            <img
+              src="./product-3.png"
+              alt="Collection"
+            />
+            <h3>플럭스 오크</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="categories section">
+        <div class="section-title-wrap">
+          <h2>Categories</h2>
+          <div class="line"></div>
+        </div>
+        <div class="section-top">
+          <p>당신의 취향과 라이프 스타일이 머무르는 곳.</p>
+          <p>오유 디자인의 감각적인 분류를 통해 당신만의 완벽한 공간을 완성하세요.</p>
+        </div>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <img
+              src="./category-1.png"
+              alt="Stool"
+            />
+            <h3>데이베드 & 소파</h3>
+          </article>
+          <article class="category-card">
+            <img
+              src="./category-2.png"
+              alt="Bar chair"
+            />
+            <h3>악센트 체어</h3>
+          </article>
+          <article class="category-card">
+            <img
+              src="./category-3.png"
+              alt="Semi-double chairs"
+            />
+            <h3>스툴 & 사이드 테이블</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="Store section">
+        <div class="section-title-wrap">
+          <div class="line"></div>
+          <h2>Showroom</h2>
+        </div>
+        <div class="store-image-wrap">
+          <img src="./store-main.png" alt="OYU store interior" />
+        </div>
+        <div class="discount-box">
+          <p>전국의 오유 매장을 확인하세요.</p>
+          <a class="btn dark" href="#">See address</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
